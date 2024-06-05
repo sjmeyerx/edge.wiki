@@ -24,15 +24,16 @@ loaded today:  060624
 
 volume_tracker
 
-edge_postsale <117,048>
+edge_postsale <115,035>
+**(postsale down 2,013 records)**
 
-edge_presale <109,645>
+edge_presale <130,356>
 
 manheim <7,724>
 
 
 
-idrive <1,126> files
+idrive <1,235> files
 
 
 
