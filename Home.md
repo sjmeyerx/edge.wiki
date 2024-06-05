@@ -1,11 +1,15 @@
-edgepipeline results
+edgedata results:
 
-stb_yymmdd:
 
->>>>> loaded 052924
+loaded today:  060624
+
+
+[stb_312_240605.xlsx](https://github.com/user-attachments/files/15586276/stb_312_240605.xlsx)
+[stb_312_240605.xlsx](https://github.com/user-attachments/files/15586276/stb_312_240605.xlsx)
+
+
 
 [Autoniq_listA_export_312_052924.xls](https://github.com/sjmeyerx/edge/files/15502329/Autoniq_listA_export_312_052924.xls)
-
 
 [Autoniq_listA_export_312_052924a.ods](https://github.com/sjmeyerx/edge/files/15502331/Autoniq_listA_export_312_052924a.ods)
 
